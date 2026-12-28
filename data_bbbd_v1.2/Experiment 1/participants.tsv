@@ -1,0 +1,28 @@
+participant_id	species	Sex	Age	Occupation	Tired	Hearing	Study_time	GPA	Caffeine	Occupation_field
+sub-02	homo sapiens	Female	30	phd	Awake	Yes	10	3.8	1	BME
+sub-03	homo sapiens	Female	29	Master's student	Awake	Yes	9	3.76	24	BME
+sub-04	homo sapiens	Male	23	Lab Admin	Awake	Yes	2	3.2	24	Higher Ed
+sub-05	homo sapiens	Male	22	unemployed	Awake	Yes	0	3.65	48	unemployed
+sub-06	homo sapiens	Female	18	student	Awake	Yes	6	3.96	12	psychology
+sub-07	homo sapiens	Male	29	Student	Awake	Yes	3	4	2	Biomedical Engineering
+sub-08	homo sapiens	Male	22	Student	Awake	Yes	0.5	3.98	30	BME
+sub-09	homo sapiens	Female	30	student	Very awake	Yes	8	4	1	EE
+sub-10	homo sapiens	Female	27	Grad Student	Awake	Yes	1	3.9	24	BME
+sub-11	homo sapiens	Female	22	Student	Awake	Yes	7	3	72	BME
+sub-12	homo sapiens	Female	39	teacher	Awake	Yes	2	4	1	biamedical engineering
+sub-13	homo sapiens	Male	18	Student	Awake	Yes	5	3.7	0	Medicine
+sub-14	homo sapiens	Female	28	PhD student	Awake	Yes	4	n/a	1	Neuroscience
+sub-15	homo sapiens	Female	23	Student	Awake	Yes	4	n/a	8	Engineering
+sub-16	homo sapiens	Female	18	Student	Moderate	Yes	3	3.75	24	Psychology
+sub-17	homo sapiens	Female	19	Student	Awake	Yes	6	3.1	24	Biomedical Engineering
+sub-18	homo sapiens	Male	19	Student	Moderate	Yes	5	3.925	0	Biomedical Engineering
+sub-19	homo sapiens	Female	21	Student	Moderate	Yes	8	3.4	48	biomedical engineering
+sub-20	homo sapiens	Female	24	student	Awake	Yes	4	4	48	biomedical engineering
+sub-21	homo sapiens	Female	20	Student	Moderate	Yes	n/a	2.8	4	Student
+sub-22	homo sapiens	Female	20	student	Awake	Yes	5	3.2	0	student
+sub-23	homo sapiens	Male	37	Research Associate	Awake	Yes	4	3.9	8	Chemical Engineering
+sub-25	homo sapiens	Male	20	Student	Moderate	Yes	3	2.9	10	n/a
+sub-26	homo sapiens	Female	32	self employed	Awake	Yes	3	4	9	maintnance
+sub-27	homo sapiens	Male	48	unemployed	Awake	Yes	10	3	8	paralegal
+sub-30	homo sapiens	Female	53	Customer Service	Awake	Yes	0	4	1	Claims
+sub-31	homo sapiens	Male	31	Property Manager	Awake	Yes	2	0.4	n/a	Real Estate
