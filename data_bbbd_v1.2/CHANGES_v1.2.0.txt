@@ -1,0 +1,38 @@
+Version 1.2.0 (11/06/26)
+
+stimuli_questionnaire.tsv, stimuli_questionnaire.json and stimuli_questionnaire_scores.tsv
+- Experiment 1: answers are listed by question number instead of presentation order.
+- Experiment 2: answers and video labels corrected; domain_score and memory_score recomputed.
+- Experiment 3: video labels corrected. sub-01 answers are matched to the questions shown after a restarted session; video 3 question 4 is n/a for sub-01.
+- Experiments 4 and 5: is_correct and total_correct count a question as correct when exactly the correct options were chosen in the order 1..numberofanswers. stimuli_questionnaire.json lists the question texts shown for videos 1 and 3. Scores are given at full precision.
+
+asrs_questionnaire.tsv
+- Experiments 2-4: inattention_subscore and hyperactivity_subscore are the sums of the 0-4 item responses (previously computed from 1-5 responses).
+- Experiment 2: added sub-16, and n/a rows for sub-27, sub-28 and sub-29.
+
+digit_span_scores.tsv
+- Experiments 4 and 5: 0 where no sequence was recalled (previously n/a).
+
+stimuli_feedback_meta.json
+- Scale labels corrected to those shown to participants.
+
+participants.tsv and participants.json
+- Added a Hearing column (experiments 1, 3, 4 and 5).
+- Caffeine: experiment 3 values filled in; experiment 4 values that were truncated to the first digit are complete; Inf means the participant does not consume caffeine; a lower bound (e.g. >24) is given as the number.
+- Study_time: experiment 4 values that were truncated to the first digit are complete; entries that are not plain numbers are n/a.
+- GPA: a GPA entered as 0 is n/a.
+- Tired is given as text in all experiments.
+- Missing values are n/a; species is "homo sapiens".
+- Column descriptions give the question asked and how entries were coded.
+
+README.md
+- Questionnaire sections describe each file's columns and scoring.
+
+Experiment 2
+- Removed the duplicate asrs_questionnaire.tsv and digit_span_scores.tsv from the dataset root.
+
+dataset_description.json
+- Name gives version 1.2.0.
+
+
+you may want to use https://github.com/madjens/bbbd-dataset/tree/main for data processing steps.

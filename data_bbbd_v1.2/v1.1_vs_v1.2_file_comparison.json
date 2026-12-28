@@ -1,0 +1,367 @@
+{
+ "1": {
+  "prefix": "",
+  "n_zip": 3690,
+  "same": 3682,
+  "added": [],
+  "changed": [
+   [
+    ".bidsignore",
+    33,
+    33
+   ],
+   [
+    "dataset_description.json",
+    816,
+    792
+   ],
+   [
+    "participants.json",
+    1261,
+    1752
+   ],
+   [
+    "participants.tsv",
+    1747,
+    1996
+   ],
+   [
+    "README.md",
+    9140,
+    9430
+   ],
+   [
+    "phenotype/stimuli_questionnaire.json",
+    34842,
+    35055
+   ],
+   [
+    "phenotype/stimuli_questionnaire.tsv",
+    82764,
+    69233
+   ],
+   [
+    "phenotype/stimuli_questionnaire_scores.tsv",
+    3146,
+    2619
+   ]
+  ],
+  "removed": []
+ },
+ "2": {
+  "prefix": "",
+  "n_zip": 8994,
+  "same": 8980,
+  "added": [],
+  "changed": [
+   [
+    "phenotype/asrs_questionnaire.json",
+    3938,
+    3273
+   ],
+   [
+    "phenotype/stimuli_feedback_meta.json",
+    382,
+    450
+   ],
+   [
+    "phenotype/asrs_questionnaire.tsv",
+    1826,
+    2159
+   ],
+   [
+    "phenotype/stimuli_questionnaire.json",
+    30880,
+    35055
+   ],
+   [
+    "phenotype/stimuli_feedback_meta.tsv",
+    3246,
+    3310
+   ],
+   [
+    "phenotype/stimuli_questionnaire.tsv",
+    93178,
+    74354
+   ],
+   [
+    "phenotype/digit_span_scores.tsv",
+    441,
+    439
+   ],
+   [
+    "phenotype/digit_span_scores.json",
+    366,
+    490
+   ],
+   [
+    "phenotype/stimuli_questionnaire_scores.tsv",
+    3394,
+    2783
+   ],
+   [
+    ".bidsignore",
+    33,
+    33
+   ],
+   [
+    "README.md",
+    10582,
+    10597
+   ],
+   [
+    "dataset_description.json",
+    816,
+    792
+   ],
+   [
+    "participants.json",
+    1618,
+    1752
+   ],
+   [
+    "participants.tsv",
+    2303,
+    2275
+   ]
+  ],
+  "removed": []
+ },
+ "3": {
+  "prefix": "",
+  "n_zip": 9872,
+  "same": 9858,
+  "added": [],
+  "changed": [
+   [
+    "phenotype/asrs_questionnaire.json",
+    3938,
+    3273
+   ],
+   [
+    "phenotype/stimuli_feedback_meta.json",
+    382,
+    450
+   ],
+   [
+    "phenotype/asrs_questionnaire.tsv",
+    2124,
+    1909
+   ],
+   [
+    "phenotype/stimuli_questionnaire.json",
+    28111,
+    28348
+   ],
+   [
+    "phenotype/stimuli_feedback_meta.tsv",
+    3884,
+    3709
+   ],
+   [
+    "phenotype/stimuli_questionnaire.tsv",
+    54689,
+    45206
+   ],
+   [
+    "phenotype/digit_span_scores.tsv",
+    429,
+    399
+   ],
+   [
+    "phenotype/digit_span_scores.json",
+    366,
+    490
+   ],
+   [
+    "phenotype/stimuli_questionnaire_scores.tsv",
+    4903,
+    3671
+   ],
+   [
+    ".bidsignore",
+    33,
+    33
+   ],
+   [
+    "README.md",
+    10938,
+    11138
+   ],
+   [
+    "dataset_description.json",
+    816,
+    792
+   ],
+   [
+    "participants.json",
+    1213,
+    1752
+   ],
+   [
+    "participants.tsv",
+    1936,
+    2117
+   ]
+  ],
+  "removed": []
+ },
+ "4": {
+  "prefix": "",
+  "n_zip": 8788,
+  "same": 8774,
+  "added": [],
+  "changed": [
+   [
+    ".bidsignore",
+    33,
+    33
+   ],
+   [
+    "dataset_description.json",
+    816,
+    792
+   ],
+   [
+    "participants.json",
+    1213,
+    1752
+   ],
+   [
+    "participants.tsv",
+    3063,
+    3268
+   ],
+   [
+    "README.md",
+    10791,
+    11274
+   ],
+   [
+    "phenotype/asrs_questionnaire.json",
+    3938,
+    3273
+   ],
+   [
+    "phenotype/asrs_questionnaire.tsv",
+    2771,
+    2716
+   ],
+   [
+    "phenotype/digit_span_scores.json",
+    366,
+    490
+   ],
+   [
+    "phenotype/digit_span_scores.tsv",
+    622,
+    574
+   ],
+   [
+    "phenotype/stimuli_feedback_meta.json",
+    550,
+    618
+   ],
+   [
+    "phenotype/stimuli_feedback_meta.tsv",
+    3189,
+    3059
+   ],
+   [
+    "phenotype/stimuli_questionnaire.json",
+    11187,
+    12433
+   ],
+   [
+    "phenotype/stimuli_questionnaire.tsv",
+    38830,
+    34327
+   ],
+   [
+    "phenotype/stimuli_questionnaire_scores.tsv",
+    2646,
+    2479
+   ]
+  ],
+  "removed": []
+ },
+ "5": {
+  "prefix": "",
+  "n_zip": 9907,
+  "same": 9893,
+  "added": [],
+  "changed": [
+   [
+    ".bidsignore",
+    33,
+    33
+   ],
+   [
+    "dataset_description.json",
+    816,
+    792
+   ],
+   [
+    "participants.json",
+    1617,
+    1752
+   ],
+   [
+    "participants.tsv",
+    3454,
+    3631
+   ],
+   [
+    "README.md",
+    10674,
+    11212
+   ],
+   [
+    "phenotype/asrs_questionnaire.json",
+    3938,
+    3273
+   ],
+   [
+    "phenotype/asrs_questionnaire.tsv",
+    3061,
+    3012
+   ],
+   [
+    "phenotype/digit_span_scores.json",
+    366,
+    490
+   ],
+   [
+    "phenotype/digit_span_scores.tsv",
+    708,
+    643
+   ],
+   [
+    "phenotype/stimuli_feedback_meta.json",
+    550,
+    618
+   ],
+   [
+    "phenotype/stimuli_feedback_meta.tsv",
+    3543,
+    3398
+   ],
+   [
+    "phenotype/stimuli_questionnaire.json",
+    11187,
+    12433
+   ],
+   [
+    "phenotype/stimuli_questionnaire.tsv",
+    43346,
+    38311
+   ],
+   [
+    "phenotype/stimuli_questionnaire_scores.tsv",
+    2971,
+    2790
+   ]
+  ],
+  "removed": []
+ }
+}
