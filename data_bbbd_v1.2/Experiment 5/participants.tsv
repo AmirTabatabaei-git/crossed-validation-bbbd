@@ -1,0 +1,49 @@
+participant_id	species	Sex	Age	Occupation	Tired	Hearing	Study_time	GPA	Caffeine	Occupation_field
+sub-01	homo sapiens	Female	19	n/a	Awake	Yes	2	3.8	18	Biomedical Engineering
+sub-02	homo sapiens	Female	28	student	Awake	Yes	2	3.7	22	Chemistry
+sub-03	homo sapiens	Female	21	Student	Awake	Yes	5	3.62	6	Biomedical Engineering
+sub-04	homo sapiens	Male	22	student	Awake	Yes	5	3.4	5	chemical engineering
+sub-05	homo sapiens	Female	19	student	Moderate	Yes	n/a	3.6	30	biomedical engineering
+sub-06	homo sapiens	Male	20	Student	Moderate	Yes	0	3.88	2.5	Bachelors of Engineering
+sub-07	homo sapiens	Male	22	Researcher	Awake	Yes	4	3.11	4.5	Nanoparticles
+sub-08	homo sapiens	Female	19	student	Awake	Yes	3	4	20	Biochemistry
+sub-10	homo sapiens	Female	18	student	Moderate	Yes	1	4	9	finances
+sub-11	homo sapiens	Male	18	student	Tired	Yes	2	3.4	n/a	physics
+sub-12	homo sapiens	Male	20	Student	Awake	Yes	3	3.42	48	Geology
+sub-13	homo sapiens	Female	19	Student	Awake	Yes	4	2.8	6	Biomedical engineering
+sub-14	homo sapiens	Female	25	student	Tired	Yes	7	3.7	9	premed
+sub-15	homo sapiens	Female	19	student	Moderate	Yes	1	3.82	24	Social Psychology & Asian Diaspora Studies
+sub-16	homo sapiens	Female	21	Student	Awake	Yes	4	3.3	48	BME
+sub-17	homo sapiens	Male	22	Student	Awake	Yes	3	3	72	Psychology/EE
+sub-18	homo sapiens	Male	29	Student	Very awake	Yes	6	3.1	8	Electrical Engineering
+sub-19	homo sapiens	Male	20	n/a	Awake	Yes	5	3.7	24	Electrical Engineering
+sub-20	homo sapiens	Female	32	n/a	Moderate	Yes	4	3.8	48	Biology
+sub-21	homo sapiens	Female	19	student	Very tired	Yes	2.5	2.4	24	architechture
+sub-22	homo sapiens	Male	21	student	Awake	Yes	3	3.2	72	psychology
+sub-23	homo sapiens	Female	18	student	Tired	Yes	3	3.4	6	Undeclared
+sub-24	homo sapiens	Female	18	student	Moderate	Yes	5	n/a	8	biology
+sub-25	homo sapiens	Female	19	student	Tired	Yes	2	3.87	10	electrical engineering
+sub-26	homo sapiens	Female	22	student	Awake	Yes	2	2.7	5	chemical engineering
+sub-27	homo sapiens	Male	19	Student	Awake	Yes	2	3.2	n/a	Biology
+sub-28	homo sapiens	Male	23	Student	Moderate	Yes	4	3.33	60	Chemical Engineering
+sub-29	homo sapiens	Male	19	Student	Moderate	Yes	3	3.1	8	Forensic Psychology
+sub-30	homo sapiens	Male	21	Student	Moderate	Yes	6	3.956	3	Mechanical Engineering
+sub-31	homo sapiens	Female	20	student	Tired	Yes	0	3.97	350	economics
+sub-32	homo sapiens	Female	31	receptionist	Awake	Yes	0	n/a	0	n\a
+sub-33	homo sapiens	Male	38	psychotherapist	Tired	Yes	n/a	n/a	n/a	social work
+sub-34	homo sapiens	Male	26	none	Awake	Yes	2	n/a	24	n/a
+sub-35	homo sapiens	Male	27	Research Analyst	Awake	Yes	0	n/a	n/a	Real Estate
+sub-36	homo sapiens	Female	32	Photographer	Awake	Yes	n/a	n/a	48	Freelance
+sub-37	homo sapiens	Female	29	Operations Manager	Very awake	Yes	n/a	n/a	5	Manufacturing
+sub-38	homo sapiens	Male	46	unemployee	Awake	Yes	2	n/a	0	Health Educator
+sub-39	homo sapiens	Male	31	Student & Bike Messenger	Moderate	Yes	2	n/a	6	Undergrad/Busines Mgmt
+sub-40	homo sapiens	Female	30	National Coordinator	Awake	Yes	n/a	n/a	72	Real Estate/Insurance
+sub-41	homo sapiens	Female	32	social worker	Moderate	Yes	n/a	n/a	96	social services
+sub-42	homo sapiens	Male	32	Vet Tech	Awake	Yes	n/a	n/a	9	n/a
+sub-43	homo sapiens	Female	29	hairstylist	Awake	No	7	4	5	n/a
+sub-44	homo sapiens	Male	39	Actor	Awake	Yes	n/a	n/a	16	n/a
+sub-45	homo sapiens	Male	33	cook	Awake	Yes	n/a	n/a	n/a	n/a
+sub-46	homo sapiens	Female	49	Personal Assistant	Moderate	Yes	n/a	n/a	4	none
+sub-47	homo sapiens	Female	47	Data Processor	Awake	Yes	0	n/a	24	n/a
+sub-48	homo sapiens	Female	24	receptionist	Moderate	Yes	1	3.8	0	medical billing and coding
+sub-49	homo sapiens	Male	27	Worker	Very awake	Yes	n/a	n/a	n/a	n/a
