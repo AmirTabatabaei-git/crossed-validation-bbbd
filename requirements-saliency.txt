@@ -1,0 +1,7 @@
+# only needed to recompute the saliency traces (saliency_reference.py)
+# plus DeepGaze: pip install git+https://github.com/matthias-k/DeepGaze  (deepgaze-pytorch 1.2.1 was used)
+torch==2.8.0
+torchvision==0.23.0
+opencv-python
+einops
+yt-dlp

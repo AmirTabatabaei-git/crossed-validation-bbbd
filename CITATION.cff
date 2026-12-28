@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code or the derived data, please cite it as below."
+title: "Validating predictions when learners are crossed with stimuli: code and derived data"
+version: 1.0.0
+date-released: 2026-12-28
+license: MIT
+type: software
+authors:
+  - family-names: Tabatabaei Hosseini
+    given-names: Seyed Amir
+    orcid: "https://orcid.org/0000-0001-8477-8466"
+    affiliation: "Department of Biomedical Engineering, İstanbul Atlas University"
+  - family-names: Moradi
+    given-names: Dunya
+    orcid: "https://orcid.org/0009-0007-1402-8214"
+    affiliation: "Department of Electrical and Electronics Engineering, Haliç University"
+keywords:
+  - cross-validation
+  - crossed random effects
+  - stimulus sampling
+  - data leakage
+  - inter-subject correlation
+  - eye tracking
+  - EEG
+references:
+  - type: dataset
+    title: "The Brain, Body, and Behavior Dataset (BBBD)"
+    version: "1.2"
+    doi: 10.5281/zenodo.24024314
+    authors:
+      - family-names: Madsen
+        given-names: Jens
+      - family-names: Kuppa
+        given-names: Nikhil
+      - family-names: Parra
+        given-names: Lucas C.

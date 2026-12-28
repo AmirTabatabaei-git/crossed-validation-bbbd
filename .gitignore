@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# feature cache (about 600 MB; rebuilt from BBBD on the first run)
+outputs/cache/
+# smoke-test output
+outputs_quick/
+# stimulus videos (not redistributable) and the DeepGaze centre-bias file
+stimuli_youtube/
+outputs/cache_saliency/centerbias_mit1003.npy
