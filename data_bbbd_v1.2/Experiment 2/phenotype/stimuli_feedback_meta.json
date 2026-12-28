@@ -1,0 +1,17 @@
+{
+  "Description": "Ratings given after each video. n/a: not answered.",
+  "questions": {
+    "engaging": "I found this video engaging",
+    "enjoyable": "I enjoyed this video",
+    "educational": "I learned something from this video"
+  },
+  "answers": {
+    "1": "Strongly disagree",
+    "2": "Disagree",
+    "3": "Somewhat disagree",
+    "4": "Neither disagree or agree",
+    "5": "Agree",
+    "6": "Somewhat agree",
+    "7": "Strongly agree"
+  }
+}
