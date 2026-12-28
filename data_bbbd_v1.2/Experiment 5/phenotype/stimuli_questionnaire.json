@@ -1,0 +1,271 @@
+{
+  "Description": "Question and answer option texts for stimuli_questionnaire.tsv. The answers there are option numbers as listed here; the correct options are 1..numberofanswers (experiments 1 and 2: option 1).",
+  "questions": {
+    "stim_01": {
+      "q1": "How is it possible to determine the temperature of a star?",
+      "q2": "What are stars made of?",
+      "q3": "Do all stars have the same size and shape?",
+      "q4": "Mark the INCORRECT sentence.",
+      "q5": "How long does it take for a star to form?",
+      "q6": "Is a shooting star a star?",
+      "q7": "Which of the following is NOT the name of a constellation:",
+      "q8": "Mark the INCORRECT sentence.",
+      "q9": "Light is a ….",
+      "q10": "Stars usually ?",
+      "q11": "What holds  a star together",
+      "q12": "What are stars?"
+    },
+    "stim_02": {
+      "q1": "Which of the following is NOT a function of the human body's immune system?",
+      "q2": "Which of the following cells could be found in the human immune system:",
+      "q3": "An antigen is a molecule capable of inducing an immune response on the part of the host organism,though sometimes antigens can be part of the host itself. Mark the one which is not an antigen",
+      "q4": "An autoimmune disorder occurs when a person's immune system mistakenly attacks their own body tissues.Which of the disorders below is NOT an autoimmune disorder?",
+      "q5": "Mark the INCORRECT sentence about inflammation",
+      "q6": "Mark the INCORRECT sentence:",
+      "q7": "Which of the following options could be a possible cause for inflammation?",
+      "q8": "Which of the names below does NOT correspond to a type of inflammation?",
+      "q9": "Mark the INCORRECT sentence about the immune system",
+      "q10": "Mark the option below that corresponds to a job that is NOT executed by the immune system.",
+      "q11": "Approximately how many body cells die fighting an infection?",
+      "q12": "What is the first cell type to intervene during a bacterial invasion?"
+    },
+    "stim_03": {
+      "q1": "How many people have ever lived and to what is it more/less comparable?",
+      "q2": "Why is the total number of ancestors much smaller than the actual math tells us?",
+      "q3": "How much of the human DNA is coded into proteins?",
+      "q4": "How would you estimate how much time has passed since the beginning of humanity?",
+      "q5": "Do humans have a higher genetic variance than i.e. group of zebras that live together?",
+      "q6": "How big is the DNA?",
+      "q7": "What does SNPs stand for and how frequent do they happen?",
+      "q8": "What is the most adequate tool to detect how close or distant related we are from each other?",
+      "q9": "What is the most adequate tool to detect the geographical origin of your ancestors?",
+      "q10": "What is the most adequate tool to detect from which Homo Sapiens lineage we originated from?",
+      "q11": "From whom do you descend originally and how is it possible to find that out?",
+      "q12": "How can SNPs be useful?"
+    }
+  },
+  "answers": {
+    "stim_01": {
+      "q1": {
+        "option1": "By its color",
+        "option2": "By its size",
+        "option3": "By its shape",
+        "option4": "All options are correct"
+      },
+      "q2": {
+        "option1": "Gas",
+        "option2": "Dust",
+        "option3": "Meteorites",
+        "option4": "All options are correct"
+      },
+      "q3": {
+        "option1": "They have the same shape, but not the same size",
+        "option2": "They have the same size, but not the same shape",
+        "option3": "They all have the same size and shape",
+        "option4": "They all have different sizes and shapes"
+      },
+      "q4": {
+        "option1": "The sun is the hottest star in the Universe",
+        "option2": "Most of the stars you see in the night sky are bigger and brighter than the sun.",
+        "option3": "Stars die and go through many phases of life, much like organic beings.",
+        "option4": "Every single star has almost the exact same chemical composition."
+      },
+      "q5": {
+        "option1": "Around  100 000 years",
+        "option2": "Around 1000 years",
+        "option3": "Around 10 000",
+        "option4": "Around 100 000 000 years"
+      },
+      "q6": {
+        "option1": "It is a small meteor",
+        "option2": "It is a exploding star",
+        "option3": "It is a dead star",
+        "option4": "It is something not listed here"
+      },
+      "q7": {
+        "option1": "Hippopotames",
+        "option2": "Scorpius",
+        "option3": "Orion",
+        "option4": "Ursa Major"
+      },
+      "q8": {
+        "option1": "There is only one type of star",
+        "option2": "Stars consist of super hot gas, the composition of which is mostly hydrogen and helium",
+        "option3": "The sun is the closest star to Earth",
+        "option4": "On a clear night, you can see stars that are over a quadrillion miles away"
+      },
+      "q9": {
+        "option1": "Both a wave and a particle",
+        "option2": "Neither a wave nor a particle",
+        "option3": "Particle",
+        "option4": "Wave"
+      },
+      "q10": {
+        "option1": "Emit light",
+        "option2": "Get light from another object",
+        "option3": "Star are defined by their shape and size, not by their light emittance",
+        "option4": "Absorb light and then emit it when the light source is gone"
+      },
+      "q11": {
+        "option1": "Its own gravity",
+        "option2": "The gravity of the sun",
+        "option3": "The gravity of the universe",
+        "option4": "It is not known"
+      },
+      "q12": {
+        "option1": "Big hot round balls of plasma",
+        "option2": "Dead meteorites",
+        "option3": "Big hot round balls of dust",
+        "option4": "None of the options"
+      }
+    },
+    "stim_02": {
+      "q1": {
+        "option1": "The immune system often causes one to contract the same illness a second time after warding off an infection.",
+        "option2": "The immune system attacks organisms and substances that invade body systems and cause disease.",
+        "option3": "The immune system is made up of a network of cells, tissues, and organs that work together to protect the body.",
+        "option4": "The immune system is a host defense system comprising many biological structures and processes within an organism."
+      },
+      "q2": {
+        "option1": "Dendritic",
+        "option2": "Antibodies",
+        "option3": "Hair cells",
+        "option4": "All options are correct"
+      },
+      "q3": {
+        "option1": "Antibodies",
+        "option2": "Bacteria",
+        "option3": "Virus",
+        "option4": "Fungi"
+      },
+      "q4": {
+        "option1": "Osteoporosis",
+        "option2": "Multiple sclerosis",
+        "option3": "Lupus",
+        "option4": "Asthma"
+      },
+      "q5": {
+        "option1": "Inflammation is a synonym for infection",
+        "option2": "Inflammation is part of the complex biological response of body tissues to harmful stimuli",
+        "option3": "Inflammation involves immune cells, blood vessels, and molecular mediators",
+        "option4": "The function of inflammation is to eliminate the initial cause of cell injury and clear out tissues damaged"
+      },
+      "q6": {
+        "option1": "All germs are bad",
+        "option2": "Vaccines educate your immune system",
+        "option3": "Sleep deprivation can impact immunity",
+        "option4": "Your immune system can attack itself"
+      },
+      "q7": {
+        "option1": "All options are correct",
+        "option2": "Physical injury, blunt or penetrating",
+        "option3": "Frostbite",
+        "option4": "Burn"
+      },
+      "q8": {
+        "option1": "Hekelitis",
+        "option2": "Rhinitis",
+        "option3": "Appendicitis",
+        "option4": "Dermatitis"
+      },
+      "q9": {
+        "option1": "Stress does not affect the way your immune system works",
+        "option2": "Your immune system can attack itself",
+        "option3": "Your immune system may suffer from lack of sleep",
+        "option4": "Disease symptoms are sometimes the result of your immune system doing its job"
+      },
+      "q10": {
+        "option1": "Produce fungi",
+        "option2": "Produce antibodies",
+        "option3": "Kill enemies",
+        "option4": "Communicate"
+      },
+      "q11": {
+        "option1": "Millions",
+        "option2": "Billions",
+        "option3": "Thousands",
+        "option4": "Hundreds"
+      },
+      "q12": {
+        "option1": "Guard cells / macrophage",
+        "option2": "Memory cells",
+        "option3": "B-cells",
+        "option4": "Dendritic cells"
+      }
+    },
+    "stim_03": {
+      "q1": {
+        "option1": "107 billion people have ever lived, which is more than the number of stars present in the milky way",
+        "option2": "107 billion people have ever lived, which is more than the number of sand grains in Australia",
+        "option3": "100 billion people have ever lived, which is more than the number of atoms in a pound of gold",
+        "option4": "100 billion people have ever lived, which is more than the number of grams in the sun"
+      },
+      "q2": {
+        "option1": "Because of inbreeding",
+        "option2": "Because every human shares an ancestor around 3000 years ago",
+        "option3": "Because we all come from the same lineage, originated from Africa",
+        "option4": "Because humanity started with a big population"
+      },
+      "q3": {
+        "option1": "0.02",
+        "option2": "0.8",
+        "option3": "0.98",
+        "option4": "0.3"
+      },
+      "q4": {
+        "option1": "Locate and identify genetic changes in DNA i.e. mutations",
+        "option2": "Locate and identify changes in cells from the mother that are passed to every offspring",
+        "option3": "By doing whole genome sequencing",
+        "option4": "It's not possible because the human DNA has mutated too much"
+      },
+      "q5": {
+        "option1": "No, because the original population was small",
+        "option2": "Of course, just look at the different looks that people have, which is directly correlated to their genetics",
+        "option3": "Yes, because our chromosomes recombine during reproduction",
+        "option4": "No, because our chromosomes don't recombine during reproduction"
+      },
+      "q6": {
+        "option1": "46 chromosomes and 6 billion base pairs",
+        "option2": "46 chromosomes and 4 billion base pairs",
+        "option3": "24 chromosomes and 6 billion base pairs",
+        "option4": "24 Chromosomes and 4 billion base pairs"
+      },
+      "q7": {
+        "option1": "Single Nucleotide Polymorphism and 1/1000 base pairs",
+        "option2": "Single Nucleotide Polymorphism and 1/100 base pairs",
+        "option3": "Single Nuclear Polymorphism and 1/100 base pairs",
+        "option4": "Single Nuclear Polymorphism and 1/1000 base pairs"
+      },
+      "q8": {
+        "option1": "Genetic changes in general",
+        "option2": "Mutations",
+        "option3": "SNPs",
+        "option4": "Mitochondrial DNA"
+      },
+      "q9": {
+        "option1": "SNPs",
+        "option2": "Mutations",
+        "option3": "Genetically changes in general",
+        "option4": "Mitochondrial DNA"
+      },
+      "q10": {
+        "option1": "Mitochondrial DNA",
+        "option2": "SNPs",
+        "option3": "Mutations",
+        "option4": "Genetically changes in general"
+      },
+      "q11": {
+        "option1": "Mitochondrial Eve, because the mitochondria doesn't go through recombination when it's passed on to the offspring",
+        "option2": "Mitochondrial Eve, because the mitochondria goes through recombination when it's passed on to the offspring",
+        "option3": "Mitochondrial Eve, because the DNA doesn't go through recombination when it's passed on to the offspring",
+        "option4": "Eve, because the mitochondria doesn't go through recombination when it's passed on to the offspring"
+      },
+      "q12": {
+        "option1": "Be able to associate to a geographical location by comparing to other people",
+        "option2": "They can be used as a personal signature",
+        "option3": "They are genetically changes thereby we can use them to identify how long ago humanity started",
+        "option4": "Since they are localized in the mitochondrial DNA we can trace back to the original Homo Sapiens lineage"
+      }
+    }
+  }
+}
