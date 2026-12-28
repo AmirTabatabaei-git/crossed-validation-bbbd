@@ -1,0 +1,57 @@
+{
+  "Description": "Adult ADHD Self-Report Scale (ASRS v1.1), 18 items. n/a: not answered.",
+  "questions": {
+    "q1": "How often do you have trouble wrapping up the final details of a project, once the challenging parts have been done?",
+    "q2": "How often do you have difficulty getting things in order when you have to do a task that requires organization?",
+    "q3": "How often do you have problems remembering appointments or obligations?",
+    "q4": "When you have a task that requires a lot of thought, how often do you avoid or delay getting started?",
+    "q5": "How often do you fidget or squirm with your hands or feet when you have to sit down for a long time?",
+    "q6": "How often do you feel overly active and compelled to do things, like you were driven by a motor?",
+    "q7": "How often do you make careless mistakes when you have to work on a boring or difficult project?",
+    "q8": "How often do you have difficulty keeping your attention when you are doing boring or repetitive work?",
+    "q9": "How often do you have difficulty concentrating on what people say to you, even when they are speaking to you directly?",
+    "q10": "How often do you misplace or have difficulty finding things at home or at work?",
+    "q11": "How often are you distracted by activity or noise around you?",
+    "q12": "How often do you leave your seat in meetings or other situations in which you are expected to remain seated?",
+    "q13": "How often do you feel restless or fidgety?",
+    "q14": "How often do you have difficulty unwinding and relaxing when you have time to yourself?",
+    "q15": "How often do you find yourself talking too much when you are in social situations?",
+    "q16": "How often do you finish the sentences of people you are talking to, before they can finish them themselves?",
+    "q17": "How often do you have difficulty waiting your turn in situations when turn taking is required?",
+    "q18": "How often do you interrupt others when they are busy?"
+  },
+  "answers": {
+    "0": "Never",
+    "1": "Rarely",
+    "2": "Sometimes",
+    "3": "Often",
+    "4": "Very Often"
+  },
+  "scoring": {
+    "dichotomous_screener_score": {
+      "description": "Number of screener items (q1-q6) at or above the threshold: Sometimes for q1-q3, Often for q4-q6.",
+      "threshold": "High symptoms: 4 or more."
+    },
+    "dichotomous_full_score": {
+      "description": "Number of items (q1-q18) at or above the threshold: Sometimes for q1-q3, q9, q12, q16, q18, Often for the others."
+    },
+    "likert_screener_score": {
+      "description": "Sum of q1-q6 (0-24).",
+      "threshold": "Low: 0-9; Mild to Moderate: 10-13; High: 14-17; Very High: 18-24"
+    },
+    "likert_full_score": {
+      "description": "Sum of q1-q18 (0-72).",
+      "threshold": "Low: 0-30; Mild to Moderate: 31-39; High: 40-49; Very High: 50-72"
+    },
+    "hyperactivity_subscore": {
+      "description": "Sum of q5, q6 and q13-q18 (0-32)."
+    },
+    "inattention_subscore": {
+      "description": "Sum of q1-q4 and q7-q12 (0-40)."
+    },
+    "references": {
+      "a": "https://www.hcp.med.harvard.edu/ncs/ftpdir/adhd/ASRS_v1.1_screener(6Q)_scoring_update.pdf",
+      "b": "https://novopsych.com.au/assessments/diagnosis/adult-adhd-self-report-scale-asrs/"
+    }
+  }
+}
