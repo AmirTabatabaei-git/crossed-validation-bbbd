@@ -1,0 +1,79 @@
+{
+ "Stars": {
+  "fps": 23.976023976023978,
+  "frames": 5001,
+  "duration_s": 208.583375,
+  "width": 854,
+  "height": 480
+ },
+ "LightBulbs": {
+  "fps": 23.976023976023978,
+  "frames": 3427,
+  "duration_s": 142.9344583333333,
+  "width": 854,
+  "height": 480
+ },
+ "Immune": {
+  "fps": 25.0,
+  "frames": 11719,
+  "duration_s": 468.76,
+  "width": 854,
+  "height": 480
+ },
+ "Internet": {
+  "fps": 25.0,
+  "frames": 9801,
+  "duration_s": 392.04,
+  "width": 854,
+  "height": 480
+ },
+ "BoysGirls": {
+  "fps": 24.0,
+  "frames": 3678,
+  "duration_s": 153.25,
+  "width": 854,
+  "height": 480
+ },
+ "Mosquitoes": {
+  "fps": 23.976023976023978,
+  "frames": 7200,
+  "duration_s": 300.29999999999995,
+  "width": 854,
+  "height": 480
+ },
+ "Related": {
+  "fps": 23.976023976023978,
+  "frames": 9233,
+  "duration_s": 385.09304166666664,
+  "width": 854,
+  "height": 480
+ },
+ "WorkEnergy": {
+  "fps": 29.97002997002997,
+  "frames": 10407,
+  "duration_s": 347.2469,
+  "width": 854,
+  "height": 480
+ },
+ "Dielectrics": {
+  "fps": 30.0,
+  "frames": 11601,
+  "duration_s": 386.7,
+  "width": 854,
+  "height": 480
+ },
+ "Planets": {
+  "fps": 24.0,
+  "frames": 6693,
+  "duration_s": 278.875,
+  "width": 640,
+  "height": 360
+ },
+ "Enzyme": {
+  "fps": 24.0,
+  "frames": 4596,
+  "duration_s": 191.5,
+  "width": 640,
+  "height": 360
+ }
+}
