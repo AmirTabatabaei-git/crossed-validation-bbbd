@@ -1,0 +1,13 @@
+Analysis,Cohort,Window,Estimate [95 % CI],p (permutation; Holm)
+"P1: development sample (70%), new learners + videos",Eye,15 s,".13 [−.07, .31]",.043; .086
+"P2: development sample (70%), new learners + videos",Eye,100%,".40 [.20, .59]",.001; .004
+"P3: development sample (70%), new learners + videos",Multimodal,15 s,".09 [−.15, .28]",.110; .110
+"P4: development sample (70%), new learners + videos",Multimodal,100%,".27 [.07, .49]",.006; .018
+"validation subset (30%), seen videos",Eye,15 s,".39 [−.03, .64]",.004
+"validation subset (30%), seen videos",Eye,100%,".51 [.17, .71]",.001
+"validation subset (30%), new videos",Eye,15 s,".39 [−.06, .64]",.004
+"validation subset (30%), new videos",Eye,100%,".50 [.16, .70]",.001
+"validation subset (30%), seen videos",Multimodal,15 s,".14 [−.29, .52]",.243
+"validation subset (30%), seen videos",Multimodal,100%,".66 [.35, .84]",.001
+"validation subset (30%), new videos",Multimodal,15 s,".11 [−.30, .49]",.297
+"validation subset (30%), new videos",Multimodal,100%,".65 [.33, .83]",.001

@@ -1,0 +1,3 @@
+exp,item_rows,participants_item_file,participants_score_file,missing_values_item_file,answer_codes,answer_key_values,is_correct_equals_answer_eq_key,duplicate_item_rows,memory_score_equals_item_sum,domain_score_equals_item_sum,n_items_equals_file_total,median_modal_option_share_per_participant,max_modal_option_share_per_participant
+1,2862,27,27,0,"1,2,3,4",1,True,0,True,True,True,0.6949152542372882,0.9322033898305084
+2,3074,29,29,0,"1,2,3,4",1,True,0,True,True,True,0.559322033898305,0.847457627118644

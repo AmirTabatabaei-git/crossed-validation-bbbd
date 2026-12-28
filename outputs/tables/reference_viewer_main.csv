@@ -1,0 +1,13 @@
+Cohort,Window,N viewers used for,r reference-free,r all viewers,Break-even (viewers),90 % of gain (viewers),r archived references [CI]
+Eye,15 s,both,.01,.27,≤ 2,≈ 9,".29 [.09, .45]"
+Eye,15 s,synchrony only,.01,.27,≤ 2,≈ 3,".29 [.09, .45]"
+Eye,15 s,normalization only,.01,.27,≤ 2,≈ 8,".29 [.09, .45]"
+Eye,100%,both,.29,.43,≈ 2,≈ 11,".42 [.26, .58]"
+Eye,100%,synchrony only,.29,.43,≤ 2,≈ 3,".42 [.26, .58]"
+Eye,100%,normalization only,.29,.43,≤ 2,≈ 11,".42 [.26, .58]"
+Multimodal,15 s,both,−.06,.12,≤ 2,≈ 20,".12 [−.09, .26]"
+Multimodal,15 s,synchrony only,−.06,.12,≤ 2,—,".12 [−.09, .26]"
+Multimodal,15 s,normalization only,−.06,.12,≤ 2,≈ 7,".12 [−.09, .26]"
+Multimodal,100%,both,.04,.39,≤ 2,≈ 10,".39 [.16, .56]"
+Multimodal,100%,synchrony only,.04,.39,≤ 2,≈ 8,".39 [.16, .56]"
+Multimodal,100%,normalization only,.04,.39,≤ 2,≈ 9,".39 [.16, .56]"

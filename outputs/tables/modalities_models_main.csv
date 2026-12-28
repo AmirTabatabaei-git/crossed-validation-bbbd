@@ -1,0 +1,13 @@
+Cohort,Features,Algorithm,r 15 s [CI],r 100% [CI]
+Eye,Eye,Ridge,".27 [.08, .43]",".43 [.26, .58]"
+Eye,Eye,Gradient boosting,".21 [.02, .36]",".40 [.22, .54]"
+Eye,Eye,Temporal CNN,".16 [−.07, .35]",".28 [.08, .46]"
+Multimodal,Eye,Ridge,".15 [−.04, .29]",".32 [.09, .51]"
+Multimodal,EEG,Ridge,".08 [−.07, .21]",".38 [.16, .55]"
+Multimodal,HR,Ridge,"−.02 [−.19, .11]","−.01 [−.17, .13]"
+Multimodal,Eye + EEG + HR,Ridge,".12 [−.08, .26]",".39 [.16, .56]"
+Multimodal,Synchrony only,Ridge,".25 [.04, .43]",".46 [.23, .62]"
+Multimodal,EEG synchrony,Ridge,".24 [.06, .43]",".45 [.24, .62]"
+Multimodal,EEG spectral,Ridge,"−.08 [−.26, .08]","−.06 [−.24, .10]"
+Multimodal,Eye + EEG + HR,Gradient boosting,".25 [.07, .39]",".41 [.21, .57]"
+Multimodal,Eye + EEG,Temporal CNN,".18 [−.03, .37]",".21 [−.03, .43]"

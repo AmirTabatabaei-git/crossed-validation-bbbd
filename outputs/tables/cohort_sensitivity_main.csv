@@ -1,0 +1,13 @@
+Cohort,Window,Rows,Learners,r new learners + videos [CI],r cohort held out [CI],Quiz KR-20
+Eye,15 s,Experiment 1 (intentional),27,".38 [.12, .60]",".33 [.13, .52]",.70
+Eye,15 s,Experiment 3 (intentional),29,".24 [−.09, .50]",".23 [−.09, .46]",.44
+Eye,15 s,Experiment 4 (incidental),42,".17 [−.20, .44]",".17 [−.20, .41]",.55
+Eye,100%,Experiment 1 (intentional),27,".58 [.32, .75]",".56 [.35, .71]",.70
+Eye,100%,Experiment 3 (intentional),29,".35 [.08, .58]",".37 [.19, .54]",.44
+Eye,100%,Experiment 4 (incidental),42,".36 [−.02, .63]",".29 [.01, .49]",.55
+Multimodal,15 s,Experiment 3 (intentional),29,".10 [−.13, .31]",".18 [−.05, .40]",.44
+Multimodal,15 s,Experiment 4 (incidental),42,".14 [−.11, .33]",".17 [−.13, .42]",.55
+Multimodal,100%,Experiment 3 (intentional),29,".34 [.10, .59]",".41 [.21, .61]",.44
+Multimodal,100%,Experiment 4 (incidental),42,".45 [.14, .68]",".45 [.25, .60]",.55
+Eye,15 s,refitted excluding Exp 1,71,".13 [−.06, .26]",—,—
+Eye,100%,refitted excluding Exp 1,71,".31 [.07, .49]",—,—

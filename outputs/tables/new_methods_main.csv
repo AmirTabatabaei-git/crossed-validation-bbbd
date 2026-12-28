@@ -1,0 +1,30 @@
+Cohort,Features,Learner,r 15 s [CI],Δr 15 s [CI],r 100 % [CI],Δr 100 % [CI],q 100 %
+Eye (Exp 1+3+4),Extended eye features only,Ridge,".03 [−.20, .23]","−.11 [−.35, .13]",".33 [.10, .51]","−.07 [−.26, .08]",.30
+Eye (Exp 1+3+4),Eye + extended features,Ridge,".10 [−.09, .29]","−.03 [−.12, .05]",".41 [.21, .59]",".00 [−.04, .04]",.92
+Eye (Exp 1+3+4),Gaze synchrony dynamics only,Ridge,"−.05 [−.20, .13]","−.18 [−.39, .04]",".36 [.14, .54]","−.04 [−.21, .11]",.53
+Eye (Exp 1+3+4),Gaze-consensus density only,Ridge,".09 [−.18, .31]","−.05 [−.31, .19]",".26 [.01, .48]","−.14 [−.39, .04]",.13
+Eye (Exp 1+3+4),Lag-tolerant gaze ISC only,Ridge,"−.02 [−.23, .16]","−.16 [−.36, .07]",".30 [.05, .49]","−.10 [−.32, .06]",.21
+Eye (Exp 1+3+4),pre-specified features,Temporal CNN,".06 [−.22, .32]","−.08 [−.30, .12]",".18 [−.03, .42]","−.22 [−.38, −.07]",.00
+Eye (Exp 1+3+4),pre-specified features,Stacked super learner,"−.03 [−.20, .15]","−.16 [−.34, .02]",".32 [.11, .51]","−.08 [−.18, .00]",.04
+Eye (Exp 1+3+4),pre-specified features,Group-DRO ridge,".12 [−.07, .29]","−.01 [−.06, .04]",".38 [.18, .58]","−.02 [−.10, .05]",.58
+Eye (Exp 1+3+4),pre-specified features,Gaussian process (ARD),"−.04 [−.20, .14]","−.17 [−.36, .02]",".23 [.01, .41]","−.18 [−.33, −.06]",.01
+Eye (Exp 1+3+4),pre-specified features,ROCKET + ridge,".09 [−.21, .32]","−.04 [−.27, .15]",".36 [.08, .56]","−.05 [−.27, .10]",.47
+Eye (Exp 1+3+4),pre-specified features,Pairwise ranking,".12 [−.09, .30]","−.01 [−.18, .12]",".38 [.18, .57]","−.02 [−.09, .03]",.42
+Eye (Exp 1+3+4),Eye + extended features,Gradient boosting,".20 [.03, .37]",".07 [−.07, .22]",".33 [.12, .52]","−.07 [−.21, .03]",.14
+Eye (Exp 1+3+4),Eye + extended features,Stacked super learner,"−.02 [−.19, .16]","−.15 [−.34, .04]",".28 [.05, .48]","−.12 [−.29, .00]",.02
+Multimodal (Exp 3+4),All + extended features,Ridge,".03 [−.18, .21]","−.06 [−.13, .01]",".23 [.00, .43]","−.04 [−.14, .04]",.23
+Multimodal (Exp 3+4),All + extended features + tangent space,Ridge,".23 [.02, .43]",".14 [−.07, .41]",".27 [.04, .48]",".00 [−.26, .29]",.99
+Multimodal (Exp 3+4),EEG + extended EEG features,Ridge,".10 [−.12, .30]",".01 [−.17, .20]",".21 [.01, .43]","−.05 [−.24, .13]",.46
+Multimodal (Exp 3+4),EEG Riemannian tangent space (not re-centred),Ridge,".25 [.04, .45]",".16 [−.05, .44]",".29 [.06, .50]",".02 [−.25, .30]",.93
+Multimodal (Exp 3+4),EEG Riemannian tangent space,Ridge,".23 [.02, .43]",".14 [−.08, .42]",".27 [.03, .48]",".00 [−.28, .28]",.96
+Multimodal (Exp 3+4),EEG neural typicality,Ridge,"−.06 [−.24, .12]","−.15 [−.39, .14]","−.01 [−.22, .16]","−.28 [−.59, −.04]",.02
+Multimodal (Exp 3+4),EEG synchrony + typicality + dynamics,Ridge,".03 [−.18, .22]","−.06 [−.30, .20]",".19 [−.07, .41]","−.08 [−.34, .12]",.42
+Multimodal (Exp 3+4),Eye + extended features,Ridge,"−.15 [−.36, .04]","−.24 [−.43, −.02]",".19 [−.10, .38]","−.08 [−.33, .10]",.32
+Multimodal (Exp 3+4),pre-specified features,Pairwise ranking,".04 [−.19, .27]","−.05 [−.22, .10]",".15 [−.05, .38]","−.12 [−.27, .02]",.06
+Multimodal (Exp 3+4),pre-specified features,Gaussian process (ARD),".03 [−.17, .19]","−.06 [−.24, .12]","−.05 [−.22, .12]","−.31 [−.55, −.12]",.00
+Multimodal (Exp 3+4),pre-specified features,Group-DRO ridge,".07 [−.16, .25]","−.02 [−.06, .02]",".25 [.04, .47]","−.01 [−.06, .03]",.57
+Multimodal (Exp 3+4),pre-specified features,Stacked super learner,".05 [−.15, .22]","−.04 [−.20, .13]",".05 [−.13, .27]","−.21 [−.38, −.05]",.00
+Multimodal (Exp 3+4),All + extended features,Stacked super learner,".14 [−.03, .31]",".05 [−.15, .30]","−.02 [−.22, .15]","−.29 [−.46, −.13]",.00
+Multimodal (Exp 3+4),All + extended features,Gradient boosting,".25 [.03, .45]",".16 [.01, .36]",".19 [−.07, .39]","−.08 [−.27, .08]",.14
+Multimodal (Exp 3+4),Eye+EEG sequences,ROCKET + ridge,".11 [−.19, .37]",".02 [−.24, .29]",".16 [−.09, .41]","−.11 [−.35, .15]",.22
+Multimodal (Exp 3+4),Eye+EEG sequences,Temporal CNN,"−.04 [−.35, .24]","−.13 [−.45, .17]","−.07 [−.31, .15]","−.34 [−.63, −.08]",.00

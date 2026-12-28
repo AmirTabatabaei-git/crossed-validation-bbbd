@@ -1,0 +1,13 @@
+Family,Cohort,Model A,Model B,Scheme,Window,Δr [95 % CI],Interval,q
+Deployable,Eye,Pre-session characteristics + physiology,Pre-session characteristics,New learners + videos,15 s,".04 [−.10, .15]",learner × video,.682
+Deployable,Eye,Pre-session characteristics + physiology,Pre-session characteristics,New learners + videos,100%,".15 [.00, .31]",learner × video,.163
+Deployable,Multimodal,Pre-session characteristics + physiology,Pre-session characteristics,New learners + videos,15 s,"−.01 [−.18, .17]",learner × video,.974
+Deployable,Multimodal,Pre-session characteristics + physiology,Pre-session characteristics,New learners + videos,100%,".15 [−.06, .31]",learner × video,.336
+Deployable,Eye,Domain test + eye (Exp 1),Pre-video domain test (Exp 1),New learners,15 s,".06 [−.06, .21]",learner,.468
+Deployable,Eye,Domain test + eye (Exp 1),Pre-video domain test (Exp 1),New learners,100%,".13 [−.04, .29]",learner,.259
+Deployable,Eye,Eye (Exp 1),Pre-video domain test (Exp 1),New learners,15 s,"−.03 [−.19, .14]",learner,.753
+Deployable,Eye,Eye (Exp 1),Pre-video domain test (Exp 1),New learners,100%,".08 [−.12, .26]",learner,.557
+Reference dependence,Eye,Eye,Reference-free eye,New learners + videos,15 s,".25 [.08, .41]",learner × video,.029
+Reference dependence,Eye,Eye,Reference-free eye,New learners + videos,100%,".14 [.03, .28]",learner × video,.097
+Reference dependence,Multimodal,Eye + EEG + HR,Reference-free physiology,New learners + videos,15 s,".18 [.00, .36]",learner × video,.163
+Reference dependence,Multimodal,Eye + EEG + HR,Reference-free physiology,New learners + videos,100%,".35 [.16, .56]",learner × video,.029

@@ -1,0 +1,16 @@
+Factor varied,Level,Algorithm,True r,Learner CI,Two-way CI,Prediction interval,True r (fold-sized models),Two-way CI (fold-sized truth)
+baseline,"10 stimuli, noise SD 0.3, β = 0.6, both sources",Gradient boosting,.21,66,90,77,.20,89
+baseline,"10 stimuli, noise SD 0.3, β = 0.6, both sources",Ridge,.30,57,82,85,.29,83
+source of dependence,learner effects only,Gradient boosting,.26,82,92,64,.24,96
+source of dependence,learner effects only,Ridge,.37,84,93,64,.36,94
+source of dependence,stimulus effects only,Gradient boosting,.31,51,92,85,.29,93
+source of dependence,stimulus effects only,Ridge,.41,55,92,95,.41,93
+number of stimuli,5,Gradient boosting,.19,65,85,85,.18,88
+number of stimuli,20,Gradient boosting,.22,67,90,84,.20,93
+number of stimuli,40,Gradient boosting,.24,88,96,80,.23,96
+fingerprint noise SD,0.1,Gradient boosting,.19,67,86,79,.18,88
+fingerprint noise SD,1,Gradient boosting,.22,61,90,81,.20,92
+fingerprint noise SD,3,Gradient boosting,.22,56,86,80,.20,89
+signal slope (β),0,Gradient boosting,.00,57,82,80,.00,83
+signal slope (β),0.3,Gradient boosting,.07,65,86,80,.06,86
+signal slope (β),1,Gradient boosting,.41,63,90,82,.39,92

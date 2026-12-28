@@ -1,0 +1,24 @@
+id,analysis,status,reported_in
+A1,"Primary hypotheses P1-P4: ridge, new learners + new videos, 15 s and full video, learner-level permutation, Holm",planned; tested with the final metric on the pooled sample,Results; Table 4
+A2,"Early vs full video: non-inferiority, margin -0.10, fixed sequence 75 -> 50 -> 25 % -> 15 s",planned (learner bootstrap),Fig. S2; output tables
+A3,Experiment 5 condition-shift test,planned,output tables only
+A4,Validation schemes T1-T4 and random rows; modality and baseline comparisons,planned,"Tables 3, 5; Tables S6-S7"
+A5,Within-video r as metric (no outcome normalisation); permutation of the reported statistic,deviation from plan,Method; Table S2
+A6,Learner x video bootstrap as interval for held-out videos,deviation from plan,Method; Tables 3-5
+A7,All labelled learners pooled; 70/30 split results reported separately,deviation from plan,Table S16
+A8,Mixed models: between- vs within-learner associations,exploratory,Table S10
+A9,Refits excluding Experiment 1 or recordings with > 50 % track loss; cohort dependence,exploratory,Fig. 4b; Table S12
+A10,Simulation of validation leakage and interval coverage,exploratory (methods),Fig. 2; Tables S18-S19
+A11,Extended features and algorithms (original 70 % development sample),exploratory,Results (one sentence); output tables
+A12,CorrCA filters refitted without each test video,exploratory (sensitivity),Supplement S5.1
+A13,Uncertainty decomposition; random-effects meta-analysis with Q-profile interval for tau; sign-flip tests; leave-one-video-out,exploratory,Table 4; Figs. S4-S5; Table S11
+A14,Block-standardised pooling of out-of-fold predictions,exploratory (sensitivity),Table S2
+A15,Reference-viewer dose-response with synchrony and normalisation varied separately; archived references,exploratory,Fig. 5; Table S13
+A16,Feature and predictor reliability by observation time (unequal-length correction); attenuation-expected accuracy,exploratory,Fig. 3b; Fig. S3; Table S4
+A17,Absolute-score estimand,exploratory,Table S8
+A18,At-risk classification and decision curves,exploratory,Table S9
+A19,"Cost-based decision example (pre-test vs physiology, Experiment 1)",exploratory,output tables only
+A20,Precision planning (learners x videos),exploratory,Fig. 6; Table S17
+A21,Reference-viewer dose-response for the first 15 s; archived references,exploratory (computed with A15),Fig. 5; Table S13
+A22,Saliency model (DeepGaze IIE) as a synthetic reference viewer (gaze-ISC analogue only; global scaling); predicted trace sampled at 10 fps in the first 15 s (primary; the 2-fps samples of the first 15 s are not analysed) and 2 fps thereafter; no time offsets (lag search reported as a diagnostic only); sensitivity analysis without Enzyme,"exploratory; added after the primary analyses, specified before being run, run once",Supplement S5.4; Table S14
+A23,"Self-referenced normalisation of reference-free features (learner's other videos, including later ones: not deployable)","exploratory; added after the primary analyses, specified before being run, run once",Supplement S5.4; Table S14

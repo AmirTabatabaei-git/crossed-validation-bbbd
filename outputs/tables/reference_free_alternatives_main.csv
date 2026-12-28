@@ -1,0 +1,13 @@
+Cohort,Alternative,Window,r reference-free,r alternative,Δr [95 % CI],q,r with reference viewers
+Eye,saliency synchrony,15 s,.01,.02,".00 [−.02, .04]",.802,.27
+Eye,saliency synchrony,100%,.29,.30,".01 [−.01, .02]",.659,.43
+Eye,"saliency, no Enzyme",15 s,−.01,−.02,".00 [−.02, .02]",—,—
+Eye,"saliency, no Enzyme",100%,.32,.32,".00 [−.01, .02]",—,—
+Eye,self-referenced,15 s,.01,−.06,"−.07 [−.27, .13]",.659,.27
+Eye,self-referenced,100%,.29,−.06,"−.35 [−.55, −.12]",.080,.43
+Multimodal,saliency synchrony,15 s,−.06,−.06,".00 [−.03, .02]",.711,.12
+Multimodal,saliency synchrony,100%,.04,.03,"−.01 [−.04, .01]",.659,.39
+Multimodal,"saliency, no Enzyme",15 s,−.04,−.03,".00 [−.02, .03]",—,—
+Multimodal,"saliency, no Enzyme",100%,.04,.04,".00 [−.02, .02]",—,—
+Multimodal,self-referenced,15 s,−.06,.03,".08 [−.15, .31]",.659,.12
+Multimodal,self-referenced,100%,.04,−.04,"−.08 [−.28, .17]",.659,.39
