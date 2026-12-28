@@ -1,0 +1,10 @@
+{
+  "Description": "Backward digit span: two sequences of each length 3-7, recalled in reverse order. n/a: not done.",
+  "score": {
+    "Description": "Longest length recalled correctly in at least one of its two trials, where the next shorter length was also recalled correctly (length 3 on its own); 0 if no sequence was recalled.",
+    "Range": "0, 3 to 7"
+  },
+  "weighted_score": {
+    "Description": "Sum over lengths 3-7 of length x share of its two trials recalled correctly."
+  }
+}

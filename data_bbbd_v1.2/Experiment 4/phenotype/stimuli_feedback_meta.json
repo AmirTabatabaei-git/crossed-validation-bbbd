@@ -1,0 +1,18 @@
+{
+  "Description": "Ratings given after each video. n/a: not answered.",
+  "questions": {
+    "watched_before": "I have already watched this video before I came here today",
+    "question_difficulty": "I found the questions for this video difficult",
+    "prior_knowledge": "I could have answered questions about this video without watching it",
+    "educational": "I learned something from this video"
+  },
+  "answers": {
+    "1": "Strongly disagree",
+    "2": "Disagree",
+    "3": "Somewhat disagree",
+    "4": "Neither disagree or agree",
+    "5": "Agree",
+    "6": "Somewhat agree",
+    "7": "Strongly agree"
+  }
+}
